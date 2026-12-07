@@ -18,7 +18,7 @@
 
 ## About me
 
-I'm a full-stack developer who builds with **Next.js, TypeScript, Prisma and PostgreSQL**, and I'm comfortable with Node.js, Express and MongoDB on the backend too. I build apps with real logins, real databases and real deployments, and I run a small web agency with a friend, building sites for businesses that need to get online without the enterprise price tag.
+I'm a full-stack developer who builds with **Next.js, TypeScript, Prisma and PostgreSQL**, and I'm comfortable with Node.js, Express and MongoDB on the backend too. I build apps with real logins, real databases and real deployments, and I run a small web agency , building sites for businesses that need to get online without the enterprise price tag.
 
 - 🚀 Just shipped: **[Europa](https://europa-0067.vercel.app/)**, a full stack social app that real people are already posting on
 - 🔭 Currently building: small business sites through my agency
