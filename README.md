@@ -1,16 +1,16 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:EC4899,100:FBBF24&height=220&section=header&text=Emperor%20Sakar&fontSize=60&fontColor=F2EEFF&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%94%20Node.js%20%C2%B7%20MongoDB%20%C2%B7%20Next.js&descAlignY=56&descSize=18&descColor=A99FC4&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:EC4899,100:FBBF24&height=220&section=header&text=Emperor%20Sakar&fontSize=60&fontColor=F2EEFF&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%94%20Next.js%20%C2%B7%20TypeScript%20%C2%B7%20PostgreSQL&descAlignY=56&descSize=18&descColor=A99FC4&animation=fadeIn"/>
 
 <a href="https://github.com/theemperorpratik-png">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=2600&pause=900&color=EC4899&center=true&vCenter=true&width=560&lines=Building+MERN+%2B+Next.js+apps;Node.js+%2B+MongoDB+is+home+turf;Helping+small+businesses+get+online;Always+shipping+something+new" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=2600&pause=900&color=EC4899&center=true&vCenter=true&width=560&lines=Building+full+stack+apps+with+Next.js;TypeScript+%2B+Prisma+%2B+PostgreSQL;Helping+small+businesses+get+online;Always+shipping+something+new" alt="Typing SVG" />
 </a>
 
 <br>
 
-<img src="https://img.shields.io/badge/Open_to-Freelance_work-8B5CF6?style=for-the-badge&labelColor=0A0714">
+<img src="https://img.shields.io/badge/Open_to-Remote_junior_roles_%C2%B7_Internships_%C2%B7_Freelance-8B5CF6?style=for-the-badge&labelColor=0A0714">
 <img src="https://img.shields.io/badge/Based_in-Nepal-EC4899?style=for-the-badge&labelColor=0A0714">
-<img src="https://img.shields.io/badge/Building-A_web_agency-FBBF24?style=for-the-badge&labelColor=0A0714">
+<img src="https://img.shields.io/badge/English-Fluent-FBBF24?style=for-the-badge&labelColor=0A0714">
 
 </div>
 
@@ -18,29 +18,21 @@
 
 ## About me
 
-I'm a full-stack developer who lives in **Node.js and MongoDB** and builds out to **React, Next.js, TypeScript, and SQL** from there. Most days I'm either deep in a MERN app or working with a friend on our web agency, building sites for small businesses that need to get online without the enterprise price tag.
+I'm a full-stack developer who builds with **Next.js, TypeScript, Prisma and PostgreSQL**, and I'm comfortable with Node.js, Express and MongoDB on the backend too. I build apps with real logins, real databases and real deployments, and I run a small web agency with a friend, building sites for businesses that need to get online without the enterprise price tag.
 
-- 🔭 Currently building — small business sites through my agency
-- 🌱 Leveling up — Next.js and TypeScript, moving past "working knowledge" into "second nature"
-- ⚡ Detour project — ESP32 robot car firmware, because sometimes software should talk to hardware
-- 💬 Ask me about — Node/Express APIs, MongoDB schema design, or shipping fast for non-technical clients
-- 📫 Reach me — see the bottom of this page
+- 🚀 Just shipped: **[Europa](https://europa-0067.vercel.app/)**, a full stack social app that real people are already posting on
+- 🔭 Currently building: small business sites through my agency
+- 🌱 Leveling up: Next.js App Router, Server Actions and TypeScript
+- 💬 Ask me about: Next.js apps, Prisma and Postgres schema design, or shipping fast for non-technical clients
+- 📫 Reach me: see the bottom of this page
 
 <br>
 
-## Stack
+## Tech stack
 
 <div align="center">
 
-**Day to day**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,js,html,css&theme=dark" />
-
-<br><br>
-
-**Also comfortable in**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,postgres&theme=dark" />
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,postgres,prisma,nodejs,express,mongodb,js,html,css&theme=dark" />
 
 </div>
 
@@ -52,25 +44,25 @@ I'm a full-stack developer who lives in **Node.js and MongoDB** and builds out t
 <tr>
 <td width="50%" valign="top">
 
-### 🃏 [Blackjack](https://github.com/theemperorpratik-png/Blackjack-Game)
-Playable browser Blackjack — full game loop, dealer logic, and card state in vanilla JS.
-<br><sub>`JavaScript` `Game logic`</sub>
+### 🌍 [Europa](https://github.com/theemperorpratik-png/europa) · [live](https://europa-0067.vercel.app/)
+Full stack social media app: auth with Clerk, posts with images, likes, comments and profile pages. Live with real users.
+<br><sub>`Next.js` `TypeScript` `Prisma` `PostgreSQL` `Clerk`</sub>
 
 </td>
 <td width="50%" valign="top">
 
-### 🔑 [Password Generator](https://github.com/theemperorpratik-png/Password_Generator)
-Strong random passwords with a length slider, symbol/number toggles, and copy on click.
-<br><sub>`JavaScript` `DOM`</sub>
+### 🏃 [Endless Runner](https://github.com/theemperorpratik-png/Endless-Runner) · [play](https://endless-runner-z6dx.onrender.com/game)
+Browser game with accounts, bcrypt-hashed passwords, sessions, saved high scores and a leaderboard.
+<br><sub>`Node.js` `Express` `MongoDB` `Canvas`</sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🏃 [Endless Runner](https://github.com/theemperorpratik-png/Endless-Runner)
-Arcade runner with collision detection and a difficulty curve that tightens as you survive.
-<br><sub>`JavaScript` `Animation`</sub>
+### 🎬 [React Movie App](https://github.com/theemperorpratik-png/reactmovieapp) · [live](https://reactmovieapp-kappa.vercel.app)
+Movie browser that pulls from an open API and displays it in a clean React UI.
+<br><sub>`React` `Vite` `REST API`</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -84,9 +76,9 @@ Chrome extension that saves any site you're on as a lead in one click.
 <tr>
 <td width="50%" valign="top">
 
-### 🎨 [INVARA](https://github.com/theemperorpratik-png/INVARA)
-Experimental electro-art site — a playground for pushing CSS further than a layout needs.
-<br><sub>`CSS` `Experimental`</sub>
+### 🃏 [Blackjack](https://github.com/theemperorpratik-png/Blackjack-Game)
+Playable browser Blackjack with a full game loop, dealer logic and card state in vanilla JS.
+<br><sub>`JavaScript` `Game logic`</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -101,32 +93,20 @@ Firmware for a Wi-Fi controlled robot car.
 
 <br>
 
-## GitHub stats
+## What I can build for you
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=theemperorpratik-png&show_icons=true&hide_border=true&bg_color=0A0714&title_color=EC4899&icon_color=22D3EE&text_color=A99FC4&ring_color=8B5CF6"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=theemperorpratik-png&layout=compact&hide_border=true&bg_color=0A0714&title_color=EC4899&text_color=A99FC4"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=theemperorpratik-png&hide_border=true&background=0A0714&stroke=8B5CF6&ring=EC4899&fire=FBBF24&currStreakLabel=EC4899&sideLabels=A99FC4&currStreakNum=F2EEFF&sideNums=F2EEFF&dates=5C617B"/>
-
-</div>
-
-<details>
-<summary><b>🐍 Contribution snake</b></summary>
-<br>
-<div align="center">
-<img src="https://raw.githubusercontent.com/theemperorpratik-png/theemperorpratik-png/output/snake.svg"/>
-</div>
-</details>
+- Websites and web apps with user accounts and a database
+- Dashboards and admin panels
+- Fixes, features and deployment for existing Node/React projects
 
 <br>
+
 
 ## Get in touch
 
 <div align="center">
 
-<a href="mailto:sakarpoudel,dev@gmail.com"><img src="https://img.shields.io/badge/Email-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0714"></a>
+<a href="mailto:sakarpoudel.dev@gmail.com"><img src="https://img.shields.io/badge/Email-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0714"></a>
 <a href="https://www.linkedin.com/in/sakar-poudel-883196436/"><img src="https://img.shields.io/badge/LinkedIn-EC4899?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0714"></a>
 <a href="https://theemperorpratik-png.github.io/portfolio-/"><img src="https://img.shields.io/badge/Portfolio-FBBF24?style=for-the-badge&logo=firefox&logoColor=0A0714&labelColor=0A0714"></a>
 
